@@ -1,6 +1,7 @@
 ![Header](github-image.png )
 <h3 align="center">Hi 👋, I'm Anish Jain</h3>
-<h4 align="center">A passionate frontend developer from India</h4>
+<h3 align="center">My moto is that Most of the time I dont learn by books I learn by mistakes and also strive for progress and not for perfection</h3>
+<h4 align="center">I am love to do code and share my knowledge who seeks to learn</h4>
 <img align="right" width="300" src="https://media.tenor.com/whgQwNlVvNkAAAAi/xero-code.gif" alt="no"/>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=anishjain34&label=Profile%20views&color=0e75b6&style=flat" alt="anishjain34" /> </p>
 
